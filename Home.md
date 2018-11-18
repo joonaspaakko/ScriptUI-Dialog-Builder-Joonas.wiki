@@ -11,4 +11,4 @@ The dialog was made using ScriptUI Dialog Builder and the code it generates was 
 This is admittedly a very isolated example as it's not displaying all of the items and the structure is not incredibly complex. Not to mention the sometimes small and sometimes big differences between applications.
 
 [(Click to enlarge)](https://github.com/joonaspaakko/ScriptUI-Dialog-Builder-Joonas/blob/master/wiki-images/Comparison.png)
-[[[https://github.com/joonaspaakko/ScriptUI-Dialog-Builder-Joonas/blob/master/wiki-images/Comparison.png|alt=Comparison between ScriptUI Dialog Builder and Illustrator CC 2019]]](https://github.com/joonaspaakko/ScriptUI-Dialog-Builder-Joonas/blob/master/wiki-images/Comparison.png)
+[[[https://github.com/joonaspaakko/ScriptUI-Dialog-Builder-Joonas/blob/master/wiki-images/Comparison.png|alt=Comparison between ScriptUI Dialog Builder and Illustrator CC 2019]]](https://raw.githubusercontent.com/joonaspaakko/ScriptUI-Dialog-Builder-Joonas/master/wiki-images/Comparison.png)
