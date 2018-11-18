@@ -1,3 +1,5 @@
 The purpose of this web app is to easily design and export Adobe Script UI dialogs. There are various limitations here and there, but the most important items/features, I would argue, are there and you should be able to make relatively complex dialogs with ease. Speaking of limitations, there are small differences between Adobe applications so the dialog preview may not entirely match what you will see in the application. The dialog preview was made using Illustrator CC dialog as the base, so that will have the least amount of differences. 
 
 It's designed to work in modern browsers, such as Chrome or Firefox and not so much Internet Explorer. Dialog data is saved locally by your browser (local storage). So if you refresh the page or come back later with the same browser, your dialog should still be there, as long as nothing goes wrong in the reconstruction of the dialog. There's always the off chance that an error of some kind wipes it clean. If you’re browsing in incognito mode, your browser will forget this data as soon as you close the tab or window.
+
+> You can find instructions in the wiki sidebar →
