@@ -6,7 +6,9 @@ It's designed to work in modern browsers, such as Chrome or Firefox and not so m
 
 ## Comparison between ScriptUI Dialog Builder preview (left) and Illustrator CC 2019 (right)
 
-Admittedly very isolated example as it's not displaying all of the items and the structure is not incredibly complex. Not to mention the sometimes small and sometimes big differences between applications.
+The dialog was made using ScriptUI Dialog Builder and the code it generates was passed through Illustrator CC 2019. You can find the JSX and the importable JSON in this [Gist](https://gist.github.com/joonaspaakko/29c8bc6321fdb76b8fd6daa32745724e).
+
+This is admittedly a very isolated example as it's not displaying all of the items and the structure is not incredibly complex. Not to mention the sometimes small and sometimes big differences between applications.
 
 [(Click to enlarge)](https://github.com/joonaspaakko/ScriptUI-Dialog-Builder-Joonas/blob/master/wiki-images/Comparison.png)
 [[[https://github.com/joonaspaakko/ScriptUI-Dialog-Builder-Joonas/blob/master/wiki-images/Comparison.png|alt=Comparison between ScriptUI Dialog Builder and Illustrator CC 2019]]](https://github.com/joonaspaakko/ScriptUI-Dialog-Builder-Joonas/blob/master/wiki-images/Comparison.png)
