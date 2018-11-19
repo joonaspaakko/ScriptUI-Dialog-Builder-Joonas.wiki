@@ -1,0 +1,1 @@
+Not everything in the web app is completely obvious, so if you can't find info on how to do something in wiki sidebar, write up an issue.
